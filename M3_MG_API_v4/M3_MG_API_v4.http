@@ -1,0 +1,6 @@
+@M3_MG_API_v4_HostAddress = http://localhost:5170
+
+GET {{M3_MG_API_v4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
